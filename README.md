@@ -1,16 +1,31 @@
-# React + Vite
+# PSC Quest
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+PSC Quest is a responsive Kerala PSC quiz platform designed and developed as a portfolio MVP. It provides a simple and focused experience for practicing PSC questions across desktop and mobile devices.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Practice Quiz
+- Mock Test
+- Previous Year Questions
+- Randomized quiz questions
+- Instant correct/wrong answer feedback
+- Quiz results and score tracking
+- User signup and login
+- Forgot and reset password flow
+- Responsive desktop and mobile interface
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Supabase
+- JavaScript
+- CSS
 
-## Expanding the Oxlint configuration
+## Design
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+The complete UI/UX was designed in Figma before development, including desktop and mobile layouts, reusable components, responsive behavior, and authentication flows.
+
+## Project Status
+
+PSC Quest is currently an MVP built for portfolio demonstration and further product development.
